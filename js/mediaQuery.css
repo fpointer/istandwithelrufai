@@ -1,0 +1,268 @@
+/*--------------MEDIA QUERY BREAKPOINTS------------- */
+
+/* FOR LAPTOPS */
+@media screen and (min-width: 1025px) {
+	/* Styles here */
+
+	/* #achievements-jumbotron .scroll-down {
+		bottom: 30px !important;
+	} */
+
+	.focus-area-jumbotron img {
+		width: 35%;
+	}
+
+	.jumbotron {
+		height: 54vh;
+	}
+}
+
+/* FOR LAPTOPS */
+@media screen and (max-width: 1024px) {
+	/* Styles here */
+	.focus-area-jumbotron img {
+		width: 52%;
+	}
+
+	/* .custom-navbar {
+		width: 100% !important;
+		margin: 0 auto;
+	} */
+
+	/* .jumbotron {
+    height: 54vh;
+  } */
+}
+
+/* FOR TABLETS*/
+@media screen and (min-width: 768px) and (max-width: 1023) {
+	/* Styles here */
+	.focus-area-jumbotron img {
+		width: 54%;
+	}
+
+	.focus-area-goal-icon img {
+		height: 115px;
+	}
+}
+
+/* FOR MOBILE PHONE */
+@media screen and (max-width: 767px) {
+	/* Styles here */
+
+	/* #myModal {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 100vw !important;
+	}
+
+	#myModal .modal-dialog {
+		width: 90% !important;
+	}
+
+	.modal-backdrop {
+		width: 100vw !important;
+	} */
+
+	.jumbotron .scroll-down {
+		bottom: 41px;
+	}
+
+	.section-title {
+		font-size: 1.7em;
+		padding: 10px 5px;
+	}
+
+	.focus-area-jumbotron img {
+		width: 100%;
+		height: 40%;
+		bottom: 65%
+	}
+
+	.focus-area-goal-icon img {
+		height: 124px;
+	}
+	.focus-areas-text {
+		width: 90%;
+	}
+
+	.about-section-text {
+		width: 90%;
+		margin-top: 30px;
+		font-size: 1.1em;
+	}
+
+	.dev-and-terms-conditions,
+	.terms-and-conditions ul {
+		display: inline-block;
+	}
+	.footer-logo img {
+		width: 40%;
+	}
+
+	.terms-and-conditions ul {
+		padding: 0;
+	}
+
+	.footer-links {
+		width: 100%;
+	}
+}
+
+@media screen and (min-device-width: 990px) and (max-device-width: 1199.99px) {
+	.custom-img-div {
+		bottom: -162px !important;
+		height: -596px !important;
+		left: -13px !important;
+	}
+}
+
+@media screen and (min-width: 992px) {
+	.slide-mobile-images,
+	.slide-mobile-image-overlay {
+		display: none;
+	}
+
+	.video-player-section {
+		display: flex;
+	}
+
+	.video-player-left-section {
+		width: 50%;
+		height: auto;
+	}
+
+	.video-player-right-section {
+		width: 50%;
+	}
+
+	.video-player-section P {
+		padding: 0 50px;
+	}
+
+	.find-out-more-btn {
+		margin-left: 50px;
+	}
+
+	.video-modal {
+		width: 600px;
+	}
+
+	/* .custom-index-jumbotron {
+		background-image: url('../assets/new_assets/HEAD-BANNER.png');
+	} */
+}
+
+/* @media screen and (min-width: 1023px) {
+	.focus-scroll-down {
+		bottom: -70px
+	}
+} */
+
+
+@media screen and (min-width: 1200px) {
+	.focus-scroll-down{
+		bottom: -90px
+	}
+}
+
+@media screen and (min-width: 1300px) {
+	.focus-scroll-down {
+		bottom: -130px
+	}
+}
+
+@media screen and (min-width: 1400px) {
+	.focus-scroll-down {
+		bottom: -180px
+	}
+}
+
+@media screen and (max-width: 991.98px) {
+	.custom-index-jumbotron {
+		position: relative;
+		background: url('../assets/images/mobile/background.jpg');
+		/* overflow: hidden; */
+	}
+
+	.scroll-down {
+		bottom: 10px;
+		opacity: 1 !important;
+		z-index: 1000;
+	}
+
+	.scroll-down a {
+		font-size: 1em;
+	}
+
+	.focus-scroll-down a{
+		color: var(--white);
+	}
+
+	.mobile-hamburger {
+		display: block;
+		position: absolute;
+		top: 30px;
+		right: 30px;
+		font-size: 1.6em;
+		cursor: pointer;
+		z-index: 999;
+	}
+
+	.mobile-hamburger.active .custom-bar:nth-child(2) {
+		opacity: 0;
+	}
+
+	.mobile-hamburger.active .custom-bar:nth-child(1) {
+		transform: translateY(8px) rotate(45deg);
+	}
+
+	.mobile-hamburger.active .custom-bar:nth-child(3) {
+		transform: translateY(-8px) rotate(-45deg);
+	}
+
+	.custom-navbar {
+		display: flex !important;
+		flex-direction: column !important;
+		padding: 10px 0;
+	}
+
+	.custom-logo img {
+		width: 50px;
+		object-fit: contain;
+	}
+
+	.custom-navbar .custom-nav-links {
+		position: fixed;
+		left: -110%;
+		top: 90px;
+		width: 100vw;
+		transition: 0.3s ease;
+		background: var(--white);
+		z-index: 9999;
+	}
+
+	.custom-navbar .custom-nav-links.active {
+		left: 0;
+	}
+
+	.custom-navbar .custom-nav-links > ul {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		padding: 0;
+		margin-bottom: 0 !important;
+	}
+
+	.custom-navbar .custom-nav-links li {
+		margin: 10px 0;
+	}
+
+	/* .custom-img-div-mobile {
+		top: -120 !important;
+		height: 90vh !important;
+		left: -20 !important;
+	} */
+}

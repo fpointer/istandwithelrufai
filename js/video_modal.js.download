@@ -1,0 +1,14 @@
+const closeBtn = document.querySelector('.video-modal-close-btn button');
+const videoModal = document.querySelector('.video-modal-section');
+
+// show blueprint modal
+window.addEventListener('load', () =>{
+    setTimeout(() =>{
+        videoModal.style.display = 'flex';
+    }, 1000);
+});
+
+// hide blueprint modal on click
+closeBtn.addEventListener('click', () => {
+    videoModal.style.display = 'none';
+})
